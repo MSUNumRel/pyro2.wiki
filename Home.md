@@ -27,7 +27,9 @@ _-Solves Riemann problem at boundary to produce Flux vector, F_
 **5- Calculate source terms S(T_munu,g,alpha)**
 
 _T_munu - stress energy tensor_
+
 _g - spacetime metric_
+
 _alpha - lapse function_
 
 **6- Update solution vector U using Equation (I)**
