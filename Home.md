@@ -10,17 +10,17 @@ S - Source Terms
 
 Define primitive variables (ex. density and pressure)
 
-(Specific numbers correspond to needed program elements)
+(Numbered items correspond to specific program elements)
 
 **1- Calculate stress energy tensor (T_munu)**
 
 **2- Primitive to conservative (density, pressure, spatial metric --> D, S, Tau)**
 
-**3- Reconstruction**
+**3- Reconstruction** (already in Pyro)
 
 _-Changes from cell averaged conservative variables to boundary values_
 
-**4- HLLE Riemann Solver**
+**4- HLLE Riemann Solver** (already in Pyro, will need to edit characteristic wave speeds)
 
 _-Solves Riemann problem at boundary to produce Flux vector, F_
 
