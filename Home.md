@@ -36,4 +36,4 @@ _-U_n --> U_n+1_
 
 **7- Conservative to primitive**
 
-This completes 1 time step, return to step 1
+This completes 1 time step, return to step **1**
