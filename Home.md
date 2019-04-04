@@ -35,3 +35,5 @@ _alpha - lapse function_
 _-U_n --> U_n+1_
 
 **7- Conservative to primitive**
+
+This completes 1 time step, return to step 1
